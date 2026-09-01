@@ -25,7 +25,7 @@ La funzione deve aprire in modalità lettura testo il file `filename` e restitui
 
 Nell'esempio precedente, la funzione restituirebbe la lista `[ 6000, 4000, 1000, -8000, 10000 ]`.
 
-Se la funzione non riesce ad aprire il file ritorna `None`.
+Se la funzione non riesce ad aprire il file ritorna una lista vuota (`[]`).
 
 I file passati alla funzione saranno sempre corretti (non servono controlli), al termine del file può esserci o meno un a capo dopo l'ultimo valore, e i valori e le loro somme saranno sempre rappresentabili con un `int`.
 
